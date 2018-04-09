@@ -16,6 +16,6 @@ If you need to use extra modules, which are not included in a standard package o
 1. Later on, do same build operations to **INSTALL** directory
 
 ## Using the library
-In your created directory, open install folder - there are built and ready to use libraries, as if you download openv-3.*.*.exe file from [OpenCV webcite](https://opencv.org/releases.html) and execute it (It only contains main library, without extension modules) 
+In your created directory, open install folder - there are built and ready to use libraries, as if you download openv-3.*.*.exe file from [OpenCV.org](https://opencv.org/releases.html) and execute it (It only contains main library, without extension modules) 
 
 [Video tutorial](https://www.youtube.com/watch?v=fIpTks0G2m0&index=11&list=PLAp0ZhYvW6XbEveYeefGSuLhaPlFML9gP) on this topic 
