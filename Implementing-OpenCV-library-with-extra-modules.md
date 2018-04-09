@@ -11,7 +11,7 @@ If you need to use extra modules, which are not included in a standard package o
 1. In the field **OPENCV_EXTRA_MODULES_PATH** write the path to your _opencv_contrib/modules_ directory
 1. Press **Cofigure** again and choose the option from a loaded modules, you would like to implement
 1. Press **Generate** button
-1. After all, in your **BUILD THE BINARIES** directory you will have many files, and one of them - is a VS project, that need to be opened in the IDE
+1. After all, in your **BUILD THE BINARIES** directory you will have many files, and one of them - is a VS project, that needs to be opened in the IDE
 1. When all files are loaded, choose the directory **ALL_BUILD** and build it in both, Debug and Release modes
 1. Later on, do same build operations to **INSTALL** directory
 
